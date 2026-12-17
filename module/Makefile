@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-2.0-or-later
 MODULE_NAME := "surface_gpe"
-MODULE_VERSION := "0.1"
+MODULE_VERSION := "0.3"
 
 KVERSION := "$(shell uname -r)"
 KDIR := /lib/modules/$(KVERSION)/build
